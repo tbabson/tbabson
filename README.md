@@ -110,21 +110,21 @@ Here is what that year actually produced:
 
 **[workplace-app](https://github.com/tbabson/workplace-app)** <sub>· Go</sub>
 
-- [`f03fbdf`](https://github.com/tbabson/workplace-app/commit/f03fbdfaaa6ef49cff2b4acacc790ba572feb8f4) feat(task): implement visibility logic for task access based on user ... <sub>· 5 days ago</sub>
-- [`06f23b3`](https://github.com/tbabson/workplace-app/commit/06f23b332578550e1fcec7cd0a2080f1ae5f3a9c) feat(chat): enhance message notifications and project room handling; ... <sub>· 5 days ago</sub>
-- [`a8fc080`](https://github.com/tbabson/workplace-app/commit/a8fc080fc6119ebb2394c954e0bb3b8422fb3ecf) feat(database): implement pingWithRetry for improved connection handling <sub>· 5 days ago</sub>
+- [`f03fbdf`](https://github.com/tbabson/workplace-app/commit/f03fbdfaaa6ef49cff2b4acacc790ba572feb8f4) feat(task): implement visibility logic for task access based on user ... <sub>· 6 days ago</sub>
+- [`06f23b3`](https://github.com/tbabson/workplace-app/commit/06f23b332578550e1fcec7cd0a2080f1ae5f3a9c) feat(chat): enhance message notifications and project room handling; ... <sub>· 6 days ago</sub>
+- [`a8fc080`](https://github.com/tbabson/workplace-app/commit/a8fc080fc6119ebb2394c954e0bb3b8422fb3ecf) feat(database): implement pingWithRetry for improved connection handling <sub>· 6 days ago</sub>
 
 **[workplace-frontend](https://github.com/tbabson/workplace-frontend)** <sub>· TypeScript</sub>
 
-- [`77dc923`](https://github.com/tbabson/workplace-frontend/commit/77dc923993df90a7edb58904be02e6ee52a5cf4f) feat: enhance task management with detailed view and improved UI for ... <sub>· 5 days ago</sub>
-- [`ccda1bf`](https://github.com/tbabson/workplace-frontend/commit/ccda1bffb88f9259a616a15556ac04a3bdb01f26) fix: update department_id handling to clear department correctly in U... <sub>· 5 days ago</sub>
-- [`20c12e7`](https://github.com/tbabson/workplace-frontend/commit/20c12e778e94ff86eca2df993e3ddbf41792c2d7) feat: implement department hierarchy and enhance error handling in va... <sub>· 5 days ago</sub>
+- [`77dc923`](https://github.com/tbabson/workplace-frontend/commit/77dc923993df90a7edb58904be02e6ee52a5cf4f) feat: enhance task management with detailed view and improved UI for ... <sub>· 6 days ago</sub>
+- [`ccda1bf`](https://github.com/tbabson/workplace-frontend/commit/ccda1bffb88f9259a616a15556ac04a3bdb01f26) fix: update department_id handling to clear department correctly in U... <sub>· 6 days ago</sub>
+- [`20c12e7`](https://github.com/tbabson/workplace-frontend/commit/20c12e778e94ff86eca2df993e3ddbf41792c2d7) feat: implement department hierarchy and enhance error handling in va... <sub>· 6 days ago</sub>
 
 **[Birthday-Backend](https://github.com/tbabson/Birthday-Backend)** <sub>· TypeScript</sub>
 
 - [`073bed8`](https://github.com/tbabson/Birthday-Backend/commit/073bed83ea79e2e3c4a2a9ee083093d6a3963d60) refactor: update email provider instructions and remove mailpit depen... <sub>· 3 weeks ago</sub>
-- [`2b4a718`](https://github.com/tbabson/Birthday-Backend/commit/2b4a718e84d473134b5b15ac8c17c2360dea271c) refactor: update docker-compose files for clarity and remove unused s... <sub>· 3 weeks ago</sub>
-- [`5612eb6`](https://github.com/tbabson/Birthday-Backend/commit/5612eb6bda9b6217e6d7299b7b111bbc0020086a) recipient <sub>· 3 months ago</sub>
+- [`2b4a718`](https://github.com/tbabson/Birthday-Backend/commit/2b4a718e84d473134b5b15ac8c17c2360dea271c) refactor: update docker-compose files for clarity and remove unused s... <sub>· 4 weeks ago</sub>
+- [`5612eb6`](https://github.com/tbabson/Birthday-Backend/commit/5612eb6bda9b6217e6d7299b7b111bbc0020086a) recipient <sub>· 4 months ago</sub>
 
 **[mealmaster-backend](https://github.com/tbabson/mealmaster-backend)** <sub>· JavaScript</sub>
 
